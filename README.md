@@ -2,7 +2,7 @@
 Documentation, examples and tools for the SUTI (Standardized Utilization of Transport Information) standard for exchange of Demand Responsive Transport information.
 
 ## Introduction
-A good starting point for getting to know the SUTI standard can be found at [SUTI Introduction (PDF)](/docs/SUTI_introduction.pdf).
+A good starting point for getting to know the SUTI standard can be found at [SUTI Introduction (PDF)](/docs/SUTI_Introduction.pdf).
 
 ## Official releases
 All official releases of the standard are found as [Tags](https://github.com/SUTI-se/SUTI/tags).
